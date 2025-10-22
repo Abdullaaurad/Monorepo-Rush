@@ -1,0 +1,1 @@
+C:\Users\97150\Desktop\Codes\Monorepo-Rush\Packages\motortraceMobile\android\app\build\intermediates\cxx\Debug\4g2w186d\obj\arm64-v8a

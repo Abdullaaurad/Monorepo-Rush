@@ -1,0 +1,98 @@
+CMake Warning in C:/Users/97150/Desktop/Codes/Monorepo-Rush/Packages/Technician/node_modules/@react-native-community/geolocation/android/build/generated/source/codegen/jni/CMakeLists.txt:
+  The object file directory
+
+    C:/Users/97150/Desktop/Codes/Monorepo-Rush/Packages/Technician/android/app/.cxx/Debug/6a8o6k17/arm64-v8a/RNCGeolocationSpec_autolinked_build/CMakeFiles/react_codegen_RNCGeolocationSpec.dir/./
+
+  has 191 characters.  The maximum full path to an object file is 250
+  characters (see CMAKE_OBJECT_PATH_MAX).  Object file
+
+    react/renderer/components/RNCGeolocationSpec/RNCGeolocationSpecJSI-generated.cpp.o
+
+  cannot be safely placed under this directory.  The build may not work
+  correctly.
+
+
+CMake Warning in C:/Users/97150/Desktop/Codes/Monorepo-Rush/Packages/Technician/node_modules/@react-native-google-signin/google-signin/android/build/generated/source/codegen/jni/CMakeLists.txt:
+  The object file directory
+
+    C:/Users/97150/Desktop/Codes/Monorepo-Rush/Packages/Technician/android/app/.cxx/Debug/6a8o6k17/arm64-v8a/RNGoogleSignInCGen_autolinked_build/CMakeFiles/react_codegen_RNGoogleSignInCGen.dir/./
+
+  has 191 characters.  The maximum full path to an object file is 250
+  characters (see CMAKE_OBJECT_PATH_MAX).  Object file
+
+    react/renderer/components/RNGoogleSignInCGen/RNGoogleSignInCGenJSI-generated.cpp.o
+
+  cannot be safely placed under this directory.  The build may not work
+  correctly.
+
+
+CMake Warning in C:/Users/97150/Desktop/Codes/Monorepo-Rush/Packages/Technician/node_modules/react-native-gesture-handler/android/build/generated/source/codegen/jni/CMakeLists.txt:
+  The object file directory
+
+    C:/Users/97150/Desktop/Codes/Monorepo-Rush/Packages/Technician/android/app/.cxx/Debug/6a8o6k17/arm64-v8a/rngesturehandler_codegen_autolinked_build/CMakeFiles/react_codegen_rngesturehandler_codegen.dir/./
+
+  has 203 characters.  The maximum full path to an object file is 250
+  characters (see CMAKE_OBJECT_PATH_MAX).  Object file
+
+    react/renderer/components/rngesturehandler_codegen/ComponentDescriptors.cpp.o
+
+  cannot be safely placed under this directory.  The build may not work
+  correctly.
+
+
+CMake Warning in C:/Users/97150/Desktop/Codes/Monorepo-Rush/Packages/Technician/node_modules/react-native-image-picker/android/build/generated/source/codegen/jni/CMakeLists.txt:
+  The object file directory
+
+    C:/Users/97150/Desktop/Codes/Monorepo-Rush/Packages/Technician/android/app/.cxx/Debug/6a8o6k17/arm64-v8a/RNImagePickerSpec_autolinked_build/CMakeFiles/react_codegen_RNImagePickerSpec.dir/./
+
+  has 189 characters.  The maximum full path to an object file is 250
+  characters (see CMAKE_OBJECT_PATH_MAX).  Object file
+
+    react/renderer/components/RNImagePickerSpec/RNImagePickerSpecJSI-generated.cpp.o
+
+  cannot be safely placed under this directory.  The build may not work
+  correctly.
+
+
+CMake Warning in C:/Users/97150/Desktop/Codes/Monorepo-Rush/Packages/Technician/node_modules/react-native-permissions/android/build/generated/source/codegen/jni/CMakeLists.txt:
+  The object file directory
+
+    C:/Users/97150/Desktop/Codes/Monorepo-Rush/Packages/Technician/android/app/.cxx/Debug/6a8o6k17/arm64-v8a/RNPermissionsSpec_autolinked_build/CMakeFiles/react_codegen_RNPermissionsSpec.dir/./
+
+  has 189 characters.  The maximum full path to an object file is 250
+  characters (see CMAKE_OBJECT_PATH_MAX).  Object file
+
+    react/renderer/components/RNPermissionsSpec/RNPermissionsSpecJSI-generated.cpp.o
+
+  cannot be safely placed under this directory.  The build may not work
+  correctly.
+
+
+CMake Warning in C:/Users/97150/Desktop/Codes/Monorepo-Rush/Packages/Technician/node_modules/react-native-vector-icons/android/build/generated/source/codegen/jni/CMakeLists.txt:
+  The object file directory
+
+    C:/Users/97150/Desktop/Codes/Monorepo-Rush/Packages/Technician/android/app/.cxx/Debug/6a8o6k17/arm64-v8a/RNVectorIconsSpec_autolinked_build/CMakeFiles/react_codegen_RNVectorIconsSpec.dir/./
+
+  has 189 characters.  The maximum full path to an object file is 250
+  characters (see CMAKE_OBJECT_PATH_MAX).  Object file
+
+    react/renderer/components/RNVectorIconsSpec/RNVectorIconsSpecJSI-generated.cpp.o
+
+  cannot be safely placed under this directory.  The build may not work
+  correctly.
+
+
+CMake Warning in C:/Users/97150/Desktop/Codes/Monorepo-Rush/Packages/Technician/node_modules/react-native-safe-area-context/android/src/main/jni/CMakeLists.txt:
+  The object file directory
+
+    C:/Users/97150/Desktop/Codes/Monorepo-Rush/Packages/Technician/android/app/.cxx/Debug/6a8o6k17/arm64-v8a/safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/./
+
+  has 185 characters.  The maximum full path to an object file is 250
+  characters (see CMAKE_OBJECT_PATH_MAX).  Object file
+
+    C_/Users/97150/Desktop/Codes/Monorepo-Rush/Packages/Technician/node_modules/react-native-safe-area-context/android/build/generated/source/codegen/jni/react/renderer/components/safeareacontext/safeareacontextJSI-generated.cpp.o
+
+  cannot be safely placed under this directory.  The build may not work
+  correctly.
+
+

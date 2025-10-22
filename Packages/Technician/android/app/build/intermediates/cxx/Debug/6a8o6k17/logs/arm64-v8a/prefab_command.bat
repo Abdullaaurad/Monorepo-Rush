@@ -1,0 +1,23 @@
+@echo off
+"C:\\Program Files\\Eclipse Adoptium\\jdk-17.0.15.6-hotspot\\bin\\java" ^
+  --class-path ^
+  "C:\\Users\\97150\\.gradle\\caches\\modules-2\\files-2.1\\com.google.prefab\\cli\\2.1.0\\aa32fec809c44fa531f01dcfb739b5b3304d3050\\cli-2.1.0-all.jar" ^
+  com.google.prefab.cli.AppKt ^
+  --build-system ^
+  cmake ^
+  --platform ^
+  android ^
+  --abi ^
+  arm64-v8a ^
+  --os-version ^
+  24 ^
+  --stl ^
+  c++_shared ^
+  --ndk-version ^
+  27 ^
+  --output ^
+  "C:\\Users\\97150\\AppData\\Local\\Temp\\agp-prefab-staging17012455950461977925\\staged-cli-output" ^
+  "C:\\Users\\97150\\.gradle\\caches\\8.14.1\\transforms\\89ee2d71482aa90a74abf94579aa4b78\\transformed\\react-android-0.80.0-debug\\prefab" ^
+  "C:\\Users\\97150\\Desktop\\Codes\\Monorepo-Rush\\Packages\\Technician\\android\\app\\build\\intermediates\\cxx\\refs\\react-native-reanimated\\5q21z5n5" ^
+  "C:\\Users\\97150\\.gradle\\caches\\8.14.1\\transforms\\67bc6afafe74fb80a28413c7f5b5c8cc\\transformed\\hermes-android-0.80.0-debug\\prefab" ^
+  "C:\\Users\\97150\\.gradle\\caches\\8.14.1\\transforms\\3ba4db1ae352eb90610ca685a00c889a\\transformed\\fbjni-0.7.0\\prefab"

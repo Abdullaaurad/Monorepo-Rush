@@ -1,0 +1,46 @@
+[
+    {
+        "merged": "com.motortracemobile.app-debug-103:/mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "com.motortracemobile.app-main-105:/mipmap-xxxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.motortracemobile.app-debug-103:/mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "com.motortracemobile.app-main-105:/mipmap-hdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.motortracemobile.app-debug-103:/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "com.motortracemobile.app-main-105:/mipmap-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.motortracemobile.app-debug-103:/drawable_rn_edit_text_material.xml.flat",
+        "source": "com.motortracemobile.app-main-105:/drawable/rn_edit_text_material.xml"
+    },
+    {
+        "merged": "com.motortracemobile.app-debug-103:/mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "com.motortracemobile.app-main-105:/mipmap-xxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.motortracemobile.app-debug-103:/mipmap-mdpi_ic_launcher.png.flat",
+        "source": "com.motortracemobile.app-main-105:/mipmap-mdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.motortracemobile.app-debug-103:/mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "com.motortracemobile.app-main-105:/mipmap-xxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.motortracemobile.app-debug-103:/mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "com.motortracemobile.app-main-105:/mipmap-xxxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.motortracemobile.app-debug-103:/mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "com.motortracemobile.app-main-105:/mipmap-xhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.motortracemobile.app-debug-103:/mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "com.motortracemobile.app-main-105:/mipmap-xhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.motortracemobile.app-debug-103:/mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "com.motortracemobile.app-main-105:/mipmap-mdpi/ic_launcher_round.png"
+    }
+]
